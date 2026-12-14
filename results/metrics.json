@@ -1,0 +1,478 @@
+{
+  "setup": {
+    "n_unique_texts": 2742,
+    "n_train": 2193,
+    "n_test": 549,
+    "seed": 42,
+    "quick": false
+  },
+  "models": {
+    "majority": {
+      "name": "Majority label (always 'fear')",
+      "metrics": {
+        "macro_f1": 0.14524361948955916,
+        "micro_f1": 0.43899018232819076,
+        "samples_f1": 0.39168184578020643,
+        "jaccard_samples": 0.3164845173041894,
+        "exact_match": 0.11657559198542805,
+        "hamming_loss": 0.29143897996357016
+      },
+      "macro_f1_95ci": [
+        0.13887451163580772,
+        0.151864406779661
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.5701275045537341,
+          "recall": 1.0,
+          "f1": 0.7262180974477959,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 181
+        }
+      },
+      "train_seconds": 0.0
+    },
+    "bow_nb": {
+      "name": "BoW + Naive Bayes",
+      "metrics": {
+        "macro_f1": 0.3845115578407052,
+        "micro_f1": 0.5227882037533512,
+        "samples_f1": 0.43527625986642376,
+        "jaccard_samples": 0.3717364905889496,
+        "exact_match": 0.20036429872495445,
+        "hamming_loss": 0.2593806921675774
+      },
+      "macro_f1_95ci": [
+        0.34915783051589167,
+        0.4192213225033625
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.5,
+          "recall": 0.05,
+          "f1": 0.09090909090909091,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.6408268733850129,
+          "recall": 0.792332268370607,
+          "f1": 0.7085714285714285,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.6829268292682927,
+          "recall": 0.1917808219178082,
+          "f1": 0.2994652406417112,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.6,
+          "recall": 0.3220338983050847,
+          "f1": 0.41911764705882354,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.627906976744186,
+          "recall": 0.2983425414364641,
+          "f1": 0.4044943820224719,
+          "support": 181
+        }
+      },
+      "train_seconds": 0.0
+    },
+    "tfidf_nb": {
+      "name": "TF-IDF + Naive Bayes",
+      "metrics": {
+        "macro_f1": 0.3887855169299424,
+        "micro_f1": 0.5163879598662208,
+        "samples_f1": 0.4281550871714806,
+        "jaccard_samples": 0.36460230722525805,
+        "exact_match": 0.20218579234972678,
+        "hamming_loss": 0.2633879781420765
+      },
+      "macro_f1_95ci": [
+        0.3506135176822179,
+        0.42294777600347405
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.35714285714285715,
+          "recall": 0.08333333333333333,
+          "f1": 0.13513513513513514,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.6639566395663956,
+          "recall": 0.7827476038338658,
+          "f1": 0.718475073313783,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.6595744680851063,
+          "recall": 0.21232876712328766,
+          "f1": 0.32124352331606215,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.5543478260869565,
+          "recall": 0.288135593220339,
+          "f1": 0.379182156133829,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.5625,
+          "recall": 0.2983425414364641,
+          "f1": 0.3898916967509025,
+          "support": 181
+        }
+      },
+      "train_seconds": 0.0
+    },
+    "tfidf_svm": {
+      "name": "TF-IDF + Linear SVM",
+      "metrics": {
+        "macro_f1": 0.47886458275632976,
+        "micro_f1": 0.5612121212121212,
+        "samples_f1": 0.4839535085436724,
+        "jaccard_samples": 0.41867030965391616,
+        "exact_match": 0.23861566484517305,
+        "hamming_loss": 0.26375227686703095
+      },
+      "macro_f1_95ci": [
+        0.444276039494434,
+        0.5136421291550495
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.3793103448275862,
+          "recall": 0.18333333333333332,
+          "f1": 0.24719101123595505,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.6715116279069767,
+          "recall": 0.7380191693290735,
+          "f1": 0.7031963470319634,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.5,
+          "recall": 0.3356164383561644,
+          "f1": 0.4016393442622951,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.5569620253164557,
+          "recall": 0.4971751412429379,
+          "f1": 0.5253731343283582,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.5833333333333334,
+          "recall": 0.46408839779005523,
+          "f1": 0.5169230769230769,
+          "support": 181
+        }
+      },
+      "train_seconds": 0.1
+    },
+    "tfidf_logreg": {
+      "name": "TF-IDF + Logistic Regression (recommended)",
+      "metrics": {
+        "macro_f1": 0.5266399964039896,
+        "micro_f1": 0.5847504114097641,
+        "samples_f1": 0.5145372538815162,
+        "jaccard_samples": 0.43351548269581053,
+        "exact_match": 0.20947176684881602,
+        "hamming_loss": 0.27577413479052826
+      },
+      "macro_f1_95ci": [
+        0.4974928054848718,
+        0.5530487999444225
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.2535211267605634,
+          "recall": 0.3,
+          "f1": 0.2748091603053435,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.697986577181208,
+          "recall": 0.6645367412140575,
+          "f1": 0.6808510638297872,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.4585987261146497,
+          "recall": 0.4931506849315068,
+          "f1": 0.4752475247524752,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.554945054945055,
+          "recall": 0.5706214689265536,
+          "f1": 0.5626740947075209,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.5630252100840336,
+          "recall": 0.7403314917127072,
+          "f1": 0.639618138424821,
+          "support": 181
+        }
+      },
+      "train_seconds": 9.8,
+      "best_params": {
+        "clean__remove_stopwords": false,
+        "clean__stem": true,
+        "clf__estimator__C": 1.0,
+        "vec__ngram_range": [
+          1,
+          1
+        ]
+      }
+    },
+    "lstm_submitted": {
+      "name": "LSTM (as submitted)",
+      "metrics": {
+        "macro_f1": 0.14524361948955916,
+        "micro_f1": 0.43899018232819076,
+        "samples_f1": 0.39168184578020643,
+        "jaccard_samples": 0.3164845173041894,
+        "exact_match": 0.11657559198542805,
+        "hamming_loss": 0.29143897996357016
+      },
+      "macro_f1_95ci": [
+        0.13887451163580772,
+        0.151864406779661
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.5701275045537341,
+          "recall": 1.0,
+          "f1": 0.7262180974477959,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 181
+        }
+      },
+      "train_seconds": 24.8,
+      "thresholds": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "metrics_at_threshold_0_5": {
+        "macro_f1": 0.14524361948955916,
+        "micro_f1": 0.43899018232819076,
+        "samples_f1": 0.39168184578020643,
+        "jaccard_samples": 0.3164845173041894,
+        "exact_match": 0.11657559198542805,
+        "hamming_loss": 0.29143897996357016
+      },
+      "epochs_trained": 9
+    },
+    "bilstm_improved": {
+      "name": "BiLSTM (masked, weighted loss)",
+      "metrics": {
+        "macro_f1": 0.5328973338609562,
+        "micro_f1": 0.5942089802769618,
+        "samples_f1": 0.5560976667534044,
+        "jaccard_samples": 0.4515482695810564,
+        "exact_match": 0.14207650273224043,
+        "hamming_loss": 0.3522768670309654
+      },
+      "macro_f1_95ci": [
+        0.5074079201631374,
+        0.5585016332351783
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.20454545454545456,
+          "recall": 0.45,
+          "f1": 0.28125,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.5812619502868069,
+          "recall": 0.9712460063897763,
+          "f1": 0.7272727272727273,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.44390243902439025,
+          "recall": 0.6232876712328768,
+          "f1": 0.5185185185185185,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.3943217665615142,
+          "recall": 0.7062146892655368,
+          "f1": 0.5060728744939271,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.48936170212765956,
+          "recall": 0.8895027624309392,
+          "f1": 0.6313725490196078,
+          "support": 181
+        }
+      },
+      "train_seconds": 15.0,
+      "thresholds": [
+        0.5,
+        0.18,
+        0.5,
+        0.44,
+        0.32
+      ],
+      "metrics_at_threshold_0_5": {
+        "macro_f1": 0.5166159866740191,
+        "micro_f1": 0.559364133134625,
+        "samples_f1": 0.5206956370890796,
+        "jaccard_samples": 0.4388888888888889,
+        "exact_match": 0.20765027322404372,
+        "hamming_loss": 0.32313296903460836
+      },
+      "epochs_trained": 13
+    },
+    "tfidf_mlp": {
+      "name": "TF-IDF + MLP (submitted, repaired)",
+      "metrics": {
+        "macro_f1": 0.5234528967887636,
+        "micro_f1": 0.5653550429669832,
+        "samples_f1": 0.5222135484430567,
+        "jaccard_samples": 0.4332119004250151,
+        "exact_match": 0.16393442622950818,
+        "hamming_loss": 0.3500910746812386
+      },
+      "macro_f1_95ci": [
+        0.49500487487577705,
+        0.5498761170718712
+      ],
+      "per_label": {
+        "anger": {
+          "precision": 0.18433179723502305,
+          "recall": 0.6666666666666666,
+          "f1": 0.2888086642599278,
+          "support": 60
+        },
+        "fear": {
+          "precision": 0.6151960784313726,
+          "recall": 0.8019169329073482,
+          "f1": 0.6962552011095701,
+          "support": 313
+        },
+        "joy": {
+          "precision": 0.4233128834355828,
+          "recall": 0.4726027397260274,
+          "f1": 0.44660194174757284,
+          "support": 146
+        },
+        "sadness": {
+          "precision": 0.39805825242718446,
+          "recall": 0.6949152542372882,
+          "f1": 0.5061728395061729,
+          "support": 177
+        },
+        "surprise": {
+          "precision": 0.5991561181434599,
+          "recall": 0.7845303867403315,
+          "f1": 0.6794258373205742,
+          "support": 181
+        }
+      },
+      "train_seconds": 4.9,
+      "thresholds": [
+        0.38,
+        0.54,
+        0.56,
+        0.38,
+        0.54
+      ],
+      "metrics_at_threshold_0_5": {
+        "macro_f1": 0.5109069579032817,
+        "micro_f1": 0.5849765258215962,
+        "samples_f1": 0.5395784543325527,
+        "jaccard_samples": 0.4377352762598664,
+        "exact_match": 0.13296903460837886,
+        "hamming_loss": 0.322040072859745
+      },
+      "epochs_trained": 12
+    }
+  },
+  "preprocessing_ablation": [
+    {
+      "remove_stopwords": false,
+      "stem": true,
+      "cv_macro_f1": 0.5187,
+      "cv_std": 0.0164
+    },
+    {
+      "remove_stopwords": true,
+      "stem": true,
+      "cv_macro_f1": 0.503,
+      "cv_std": 0.0188
+    },
+    {
+      "remove_stopwords": false,
+      "stem": false,
+      "cv_macro_f1": 0.4978,
+      "cv_std": 0.0104
+    },
+    {
+      "remove_stopwords": true,
+      "stem": false,
+      "cv_macro_f1": 0.475,
+      "cv_std": 0.0122
+    }
+  ]
+}

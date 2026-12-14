@@ -1,0 +1,81 @@
+{
+  "n_texts": 2768,
+  "label_counts": {
+    "anger": 333,
+    "fear": 1611,
+    "joy": 674,
+    "sadness": 878,
+    "surprise": 839
+  },
+  "label_share": {
+    "anger": 0.1203,
+    "fear": 0.582,
+    "joy": 0.2435,
+    "sadness": 0.3172,
+    "surprise": 0.3031
+  },
+  "label_cardinality": 1.566,
+  "labels_per_text": {
+    "0": 239,
+    "1": 1141,
+    "2": 1031,
+    "3": 298,
+    "4": 57,
+    "5": 2
+  },
+  "co_occurrence": {
+    "anger": {
+      "anger": 0,
+      "fear": 239,
+      "joy": 7,
+      "sadness": 154,
+      "surprise": 112
+    },
+    "fear": {
+      "anger": 239,
+      "fear": 0,
+      "joy": 104,
+      "sadness": 682,
+      "surprise": 585
+    },
+    "joy": {
+      "anger": 7,
+      "fear": 104,
+      "joy": 0,
+      "sadness": 47,
+      "surprise": 157
+    },
+    "sadness": {
+      "anger": 154,
+      "fear": 682,
+      "joy": 47,
+      "sadness": 0,
+      "surprise": 200
+    },
+    "surprise": {
+      "anger": 112,
+      "fear": 585,
+      "joy": 157,
+      "sadness": 200,
+      "surprise": 0
+    }
+  },
+  "words_per_text": {
+    "count": 2768.0,
+    "mean": 15.45,
+    "std": 10.87,
+    "min": 1.0,
+    "25%": 8.0,
+    "50%": 13.0,
+    "75%": 20.0,
+    "max": 89.0
+  },
+  "mean_words_by_label": {
+    "anger": 14.8,
+    "fear": 15.94,
+    "joy": 16.79,
+    "sadness": 16.03,
+    "surprise": 13.72
+  },
+  "exact_duplicate_texts": 8
+}
