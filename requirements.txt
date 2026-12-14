@@ -1,0 +1,10 @@
+# Runtime dependencies (tested with Python 3.12).
+# For a plain install: pip install -r requirements.txt && pip install -e .
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.5,<1.10
+nltk>=3.8
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+tensorflow>=2.16,<2.21

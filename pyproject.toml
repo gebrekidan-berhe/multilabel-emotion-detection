@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emotion-detection"
+version = "1.0.0"
+description = "Multi-label emotion detection in English text (SemEval-2025 Task 11, Track A): classical baselines vs. LSTM vs. TF-IDF neural network with a class-weighted loss."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Gebrekidan Assefa Berhe" }]
+keywords = ["nlp", "emotion-detection", "multi-label-classification", "semeval", "tensorflow", "scikit-learn"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.5,<1.10",
+    "nltk>=3.8",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+neural = ["tensorflow>=2.16,<2.21"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+emotion-eda = "emotion_detection.eda:main"
+emotion-train = "emotion_detection.train:main"
+emotion-predict = "emotion_detection.predict:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["neural: tests that need TensorFlow (skipped if it is not installed)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["experiments/archive"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

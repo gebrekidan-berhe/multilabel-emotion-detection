@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Multi-label Emotion Detection (SemEval-2025 Task 11, Track A)"
+authors:
+  - family-names: Berhe
+    given-names: Gebrekidan Assefa
+version: 1.0.0
+date-released: 2025-07-18
+license: MIT
+keywords:
+  - natural language processing
+  - emotion detection
+  - multi-label classification
+  - SemEval-2025
